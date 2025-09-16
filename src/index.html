@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riak Editor</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/loader.js"></script>
+</head>
+
+<body>
+    <main class="container">
+        <h1>Riak Editor</h1>
+
+        <div class="input-group">
+            <input id="url-input" placeholder="Enter Riak URL..." />
+            <input id="username-input" value="" placeholder="Username" />
+            <input id="password-input" type="password" value="" placeholder="Password" />
+            <button id="fetch-button">Fetch</button>
+        </div>
+
+        <div class="editor-container">
+            <div id="editor"></div>
+            <div id="links-panel" class="links-panel hidden">
+                <div class="links-header">
+                    <span>Links</span>
+                </div>
+                <textarea id="links-editor" placeholder="Link header content"></textarea>
+            </div>
+        </div>
+
+        <div class="bottom-panel">
+            <div class="metadata">
+                <span>Last Modified: </span>
+                <span id="last-modified">-</span>
+            </div>
+            <div class="actions">
+                <button id="links-button">Show Links</button>
+                <button id="save-button">Save</button>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
